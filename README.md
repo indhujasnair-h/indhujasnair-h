@@ -2,10 +2,10 @@
 
 <div align="center">
 
-### Aspiring SOC Analyst | Blue Team | Threat Detection | Penetration Testing Intern
+### Aspiring SOC Analyst | Blue Team | SIEM & Threat Detection | Pentesting Foundations
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00B8A9&center=true&vCenter=true&width=700&lines=Cybersecurity+Fresher+from+Kerala%2C+India;Detect.+Investigate.+Respond.+Repeat.;Building+SOC+home+labs+with+Splunk+%26+Kali;Open+to+SOC+Analyst+roles+%26+internships" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00B8A9&center=true&vCenter=true&width=700&lines=Cybersecurity+Fresher+from+Kerala%2C+India;Detect.+Investigate.+Respond.+Repeat.;Building+SOC+home+labs+with+Splunk+%26+Kali;Open+to+SOC+Analyst+roles+%26+internships+%E2%80%93+any+location" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -22,8 +22,8 @@
 
 I'm a **cybersecurity fresher from Kerala** aiming for an **entry-level SOC Analyst** role. I enjoy understanding how attacks work, how defenders detect them, and building small tools and labs that prove it.
 
-- 🔬 **Research:** Penetration testing, vulnerability assessment and web app security (intern at Thinkspace Edutech)
-- 🛡️ **Defence:** SIEM monitoring with Splunk, log analysis, alert triage and detection rules
+- 🛡️ **Defence:** SIEM monitoring with Splunk, log analysis, alert triage, detection rules and incident investigation
+- 🔬 **Pentesting:** Hands-on penetration testing internship at Thinkspace Edutech: reconnaissance, vulnerability assessment and web app testing with Nmap, Burp Suite, Nessus and Kali Linux. It taught me how attackers think and what traces they leave behind
 - ⚙️ **Engineering:** Python security utilities (like my port scanner) and full-stack web development
 - 🚀 **Exploration:** Packet analysis with Wireshark, honeypots, IDS and phishing simulations
 - 🏗️ **Currently building:** SOC home labs: attack and detect scenarios with Kali, Splunk and Sysmon
@@ -35,7 +35,7 @@ I'm a **cybersecurity fresher from Kerala** aiming for an **entry-level SOC Anal
 $ cat mission.txt
 Detect. Investigate. Respond. Repeat.
 
-$ echo "Open to SOC Analyst roles and internships in Kochi / remote"
+$ echo "Open to SOC Analyst roles and internships, any location, open to relocate"
 ```
 
 ---
@@ -59,12 +59,12 @@ $ echo "Open to SOC Analyst roles and internships in Kochi / remote"
 
 ### 🎯 Focus Areas
 
-| 🔵 Blue Team | 🔴 Red Team (Foundations) | 🧠 Core Skills |
+| 🔵 SOC Operations | 🔎 Detection & Analysis | 🔴 Pentesting |
 |---|---|---|
-| SIEM monitoring | Penetration testing | Log analysis |
-| Alert triage | Vulnerability assessment | Network traffic analysis |
-| Threat detection rules | Web app security | Incident documentation |
-| Incident response basics | Recon & scanning | MITRE ATT&CK mapping |
+| SIEM monitoring | Detection rules | Recon & scanning (Nmap) |
+| Alert triage | Log & Sysmon analysis | Web app testing (Burp Suite) |
+| Incident response basics | Network traffic analysis (Wireshark) | Vulnerability assessment (Nessus) |
+| Incident documentation | Honeypots & IDS | MITRE ATT&CK mapping |
 
 ---
 
@@ -146,8 +146,8 @@ graph LR
     style D fill:#00b8a9,stroke:#fff,color:#000
 ```
 
-- [x] Cybersecurity diploma and pentesting internship
-- [x] Core tools: Splunk, Wireshark, Nmap, Burp Suite
+- [x] Cybersecurity diploma and hands-on penetration testing internship
+- [x] Core tools: Splunk, Wireshark, Nmap, Burp Suite, Sysmon
 - [ ] Complete SOC home-lab portfolio
 - [ ] Earn an industry certification (Security+ / CySA+ / SC-200)
 - [ ] Land an entry-level SOC Analyst role 🎯
