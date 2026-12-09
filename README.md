@@ -1,43 +1,42 @@
-<!-- ===================== HEADER ===================== -->
+# 👋 Hi, I'm Indhuja S
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Indhuja%20S&fontSize=60&fontColor=00ffd5&animation=fadeIn&fontAlignY=38&desc=Aspiring%20SOC%20Analyst%20%7C%20Blue%20Team%20%7C%20Threat%20Detection&descAlignY=60&descSize=18" width="100%" alt="header"/>
+### Aspiring SOC Analyst | Blue Team | Threat Detection | Penetration Testing Intern
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FFD5&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Indhuja+from+Kerala%2C+India;Cybersecurity+Fresher+%7C+SOC+Analyst+in+the+making;I+hunt+threats+in+logs+and+break+things+ethically;Open+to+SOC+Analyst+roles+%26+internships" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00B8A9&center=true&vCenter=true&width=700&lines=Cybersecurity+Fresher+from+Kerala%2C+India;Detect.+Investigate.+Respond.+Repeat.;Building+SOC+home+labs+with+Splunk+%26+Kali;Open+to+SOC+Analyst+roles+%26+internships" alt="Typing SVG" />
 </a>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=indhujasnair-h&label=Profile%20Views&color=00b8a9&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/indhujasnair-h?label=Followers&style=for-the-badge&logo=github&color=203a43)
-![Status](https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=indhujasnair-h&label=Profile%20Views&color=00b8a9&style=flat-square)
+![Followers](https://img.shields.io/github/followers/indhujasnair-h?label=Followers&style=flat-square&logo=github&color=203a43)
+![Status](https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat-square)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+### `$ whoami`
 
-```python
-class Indhuja:
-    name       = "Indhuja S"
-    location   = "Ernakulam, Kerala, India 🌴"
-    role       = "Cybersecurity Fresher | Aspiring SOC Analyst"
-    experience = "Penetration Testing Intern @ Thinkspace Edutech"
-    studying   = "Online MCA in Cyber Security @ Lovely Professional University"
-    languages  = ["English", "Hindi", "Malayalam", "French (intermediate)", "Tamil (intermediate)"]
-    mindset    = "Detect. Investigate. Respond. Repeat."
+I'm a **cybersecurity fresher from Kerala** aiming for an **entry-level SOC Analyst** role. I enjoy understanding how attacks work, how defenders detect them, and building small tools and labs that prove it.
 
-    def current_goal(self):
-        return "Land an entry-level SOC Analyst role and grow into threat hunting & incident response"
+- 🔬 **Research:** Penetration testing, vulnerability assessment and web app security (intern at Thinkspace Edutech)
+- 🛡️ **Defence:** SIEM monitoring with Splunk, log analysis, alert triage and detection rules
+- ⚙️ **Engineering:** Python security utilities (like my port scanner) and full-stack web development
+- 🚀 **Exploration:** Packet analysis with Wireshark, honeypots, IDS and phishing simulations
+- 🏗️ **Currently building:** SOC home labs: attack and detect scenarios with Kali, Splunk and Sysmon
+- 🎓 **Training:** Diploma in Cybersecurity, OCSP (Offenso Hackers Academy), online MCA in Cyber Security (ongoing)
+- 🎯 **Focus:** Landing a SOC Analyst role and growing into threat hunting and incident response
+- 🌐 **Languages:** English, Hindi, Malayalam, with Tamil and French at intermediate level
+
+```bash
+$ cat mission.txt
+Detect. Investigate. Respond. Repeat.
+
+$ echo "Open to SOC Analyst roles and internships in Kochi / remote"
 ```
-
-- 🔭 Building **SOC home-lab projects**: SIEM, attack & detect labs, Sysmon, PCAP analysis, honeypots and more
-- 🛡️ Learning to think like an attacker so I can **defend like a pro**
-- 🌱 Currently deepening: **SIEM detection engineering, log analysis, incident response**
-- 💬 Ask me about: **Splunk, Wireshark, Nmap, Burp Suite, Kali Linux, Nessus**
-- ⚡ Fun fact: I can switch between **Malayalam, English, Hindi, Tamil and French** faster than I switch tabs
 
 ---
 
@@ -71,40 +70,36 @@ class Indhuja:
 
 ## 🚀 Featured Projects
 
-> 🧪 My home lab is where theory turns into detections.
-
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🕵️ Attack &amp; Detect Lab</h3>
-      <p>Simulated Nmap scans, brute-force logins and phishing payloads from Kali against target VMs, then detected them in SIEM logs with custom detection rules.</p>
-      <p><b>Stack:</b> Kali Linux • Splunk • Sysmon • VirtualBox</p>
-      <a href="https://github.com/indhujasnair-h/attack-detect-lab">🔗 View Repo</a>
+      <h3>🔍 Network Port Scanner</h3>
+      <p>A Python-based port scanner that probes a target host for open ports and services, built to understand how reconnaissance tools like Nmap work under the hood.</p>
+      <p><b>Stack:</b> Python • Sockets • Networking</p>
+      <a href="https://github.com/indhujasnair-h/network-port-scanner">🔗 View Repo</a>
     </td>
     <td width="50%" valign="top">
-      <h3>📊 SIEM Home Lab</h3>
-      <p>Log ingestion pipeline with dashboards and alerts for authentication failures, suspicious processes and network anomalies.</p>
-      <p><b>Stack:</b> Splunk • Windows Event Logs • Sysmon</p>
-      <a href="https://github.com/indhujasnair-h/siem-home-lab">🔗 View Repo</a>
+      <h3>☕ Coffee Shop Website</h3>
+      <p>A responsive coffee shop website with a clean layout, menu and landing sections, built from scratch.</p>
+      <p><b>Stack:</b> HTML • CSS</p>
+      <a href="https://github.com/indhujasnair-h/coffeeshop">🔗 View Repo</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🦈 PCAP Analysis Reports</h3>
-      <p>Packet-level investigations of malicious traffic with indicators of compromise, timelines and written findings.</p>
-      <p><b>Stack:</b> Wireshark • Zeek • Python</p>
-      <a href="https://github.com/indhujasnair-h/pcap-analysis">🔗 View Repo</a>
+      <h3>🏠 Nest Rentals</h3>
+      <p>A rental listing website that lets visitors browse properties through a simple, user-friendly interface.</p>
+      <p><b>Stack:</b> HTML • CSS</p>
+      <a href="https://github.com/indhujasnair-h/nestrentals">🔗 View Repo</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🍯 Honeypot &amp; IDS Lab</h3>
-      <p>Deployed a honeypot and IDS to capture attacker behaviour and study real-world scan and brute-force patterns.</p>
-      <p><b>Stack:</b> Honeypot • Snort/Suricata • Linux</p>
-      <a href="https://github.com/indhujasnair-h/honeypot-ids-lab">🔗 View Repo</a>
+      <h3>🧪 SOC Home Labs <sub>(in progress)</sub></h3>
+      <p>Building a SIEM lab with attack and detect scenarios: Nmap scans, brute-force logins and phishing payloads from Kali, caught with custom detection rules.</p>
+      <p><b>Stack:</b> Kali Linux • Splunk • Sysmon • VirtualBox</p>
+      <a href="https://github.com/indhujasnair-h">🔜 Repos coming soon</a>
     </td>
   </tr>
 </table>
-
-<!-- ✏️ Update repo names/links above to match your real repositories -->
 
 ---
 
@@ -164,8 +159,6 @@ graph LR
 <div align="center">
 
 <a href="https://www.linkedin.com/in/indhuja-s-642818431"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://tryhackme.com/p/YOUR-THM"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
 <a href="https://github.com/indhujasnair-h"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
