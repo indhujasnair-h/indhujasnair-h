@@ -40,35 +40,83 @@ $ echo "Open to SOC Analyst roles and internships, any location, open to relocat
 
 ---
 
-## 🧰 Tech Arsenal
+### `$ cat expertise.txt`
 
-### 🛡️ Security Tools
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔵 Security Operations</h3>
+      <ul>
+        <li>SIEM monitoring and analysis</li>
+        <li>Detection rule writing</li>
+        <li>Log analysis and correlation</li>
+        <li>Alert triage and investigation</li>
+        <li>Incident response fundamentals</li>
+        <li>Sysmon and endpoint telemetry</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔴 Offensive Security</h3>
+      <ul>
+        <li>Web application penetration testing</li>
+        <li>Network reconnaissance</li>
+        <li>Vulnerability assessment</li>
+        <li>Brute-force and phishing simulation</li>
+        <li>Attack and detect lab scenarios</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ Security Engineering</h3>
+      <ul>
+        <li>Python security utilities</li>
+        <li>Home SOC lab design</li>
+        <li>Full-stack web development (MEARN, Next.js)</li>
+        <li>Virtual lab setup (VirtualBox)</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧬 Research &amp; Analysis</h3>
+      <ul>
+        <li>PCAP and network traffic analysis</li>
+        <li>Honeypots and IDS</li>
+        <li>MITRE ATT&amp;CK mapping</li>
+        <li>Phishing analysis</li>
+        <li>Incident documentation</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### `$ ls ./tech-stack`
+
+**🔵 Security Operations**
+
 <p>
   <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white"/>
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge&logo=windows&logoColor=white"/>
+</p>
+
+**🔴 Offensive Security**
+
+<p>
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
   <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white"/>
   <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
   <img src="https://img.shields.io/badge/Nessus-00C1DE?style=for-the-badge&logo=tenable&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
 </p>
 
-### 💻 Development & Platforms
+**💻 Development & Platforms**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,html,css,git,github,linux,bash,python&perline=7" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,nodejs,express,mongodb,html,css,git,github,linux,bash&perline=7" />
 </p>
-
-### 🎯 Focus Areas
-
-| 🔵 SOC Operations | 🔎 Detection & Analysis | 🔴 Pentesting |
-|---|---|---|
-| SIEM monitoring | Detection rules | Recon & scanning (Nmap) |
-| Alert triage | Log & Sysmon analysis | Web app testing (Burp Suite) |
-| Incident response basics | Network traffic analysis (Wireshark) | Vulnerability assessment (Nessus) |
-| Incident documentation | Honeypots & IDS | MITRE ATT&CK mapping |
 
 ---
 
-## 🚀 Featured Projects
+### `$ ls ./projects`
 
 <table>
   <tr>
@@ -79,31 +127,39 @@ $ echo "Open to SOC Analyst roles and internships, any location, open to relocat
       <a href="https://github.com/indhujasnair-h/network-port-scanner">🔗 View Repo</a>
     </td>
     <td width="50%" valign="top">
-      <h3>☕ Coffee Shop Website</h3>
-      <p>A responsive coffee shop website with a clean layout, menu and landing sections, built from scratch.</p>
-      <p><b>Stack:</b> HTML • CSS</p>
-      <a href="https://github.com/indhujasnair-h/coffeeshop">🔗 View Repo</a>
+      <h3>🕵️ Attack &amp; Detect Lab <sub>(in progress)</sub></h3>
+      <p>Nmap scans, brute-force logins and phishing payloads launched from Kali against target VMs, then detected in SIEM logs with custom detection rules.</p>
+      <p><b>Stack:</b> Kali Linux • Splunk • Sysmon • VirtualBox</p>
+      <a href="https://github.com/indhujasnair-h">🔜 Repo coming soon</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏠 Nest Rentals</h3>
-      <p>A rental listing website that lets visitors browse properties through a simple, user-friendly interface.</p>
-      <p><b>Stack:</b> HTML • CSS</p>
-      <a href="https://github.com/indhujasnair-h/nestrentals">🔗 View Repo</a>
+      <h3>📊 SIEM Home Lab <sub>(in progress)</sub></h3>
+      <p>Log ingestion with dashboards and alerts for failed logins, suspicious processes and network anomalies, built around the SOC analyst workflow.</p>
+      <p><b>Stack:</b> Splunk • Windows Event Logs • Sysmon</p>
+      <a href="https://github.com/indhujasnair-h">🔜 Repo coming soon</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧪 SOC Home Labs <sub>(in progress)</sub></h3>
-      <p>Building a SIEM lab with attack and detect scenarios: Nmap scans, brute-force logins and phishing payloads from Kali, caught with custom detection rules.</p>
-      <p><b>Stack:</b> Kali Linux • Splunk • Sysmon • VirtualBox</p>
-      <a href="https://github.com/indhujasnair-h">🔜 Repos coming soon</a>
+      <h3>🍯 Honeypot &amp; IDS Lab <sub>(in progress)</sub></h3>
+      <p>A honeypot and intrusion detection setup to capture real scan and brute-force behaviour, then study the alerts and logs it generates.</p>
+      <p><b>Stack:</b> Honeypot • Snort/Suricata • Linux</p>
+      <a href="https://github.com/indhujasnair-h">🔜 Repo coming soon</a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📜 Log Analyzer <sub>(planned)</sub></h3>
+      <p>A simple Python script that scans authentication logs for repeated failed logins and flags suspicious IP addresses, a small step toward automated alert triage.</p>
+      <p><b>Stack:</b> Python • Regex • Linux logs</p>
+      <a href="https://github.com/indhujasnair-h">🔜 Repo coming soon</a>
     </td>
   </tr>
 </table>
 
 ---
 
-## 📈 GitHub Stats
+### `$ git log --stats`
 
 <div align="center">
 
@@ -117,54 +173,5 @@ $ echo "Open to SOC Analyst roles and internships, any location, open to relocat
 <br/>
 
 <img src="https://github-profile-trophy.vercel.app/?username=indhujasnair-h&theme=tokyonight&no-frame=true&row=1&column=7" />
-
-</div>
-
----
-
-## 🎓 Education & Experience
-
-| 📅 | What | Where |
-|---|---|---|
-| 🔄 Ongoing | Online MCA, Cyber Security | Lovely Professional University, Punjab |
-| ✅ | Diploma in Cybersecurity | Blueshell Technologies |
-| ✅ | OCSP (Offensive Cyber Security Professional) | Offenso Hackers Academy |
-| ✅ | MEA(R)N Full Stack, Next JS | Luminar Technolab |
-| ✅ | BCA | Mar Elias College |
-| 💼 | Penetration Testing Intern | Thinkspace Edutech Pvt. Ltd. |
-
----
-
-## 🗺️ My Roadmap
-
-```mermaid
-graph LR
-    A[Foundations: Networking & Linux] --> B[Pentest Internship]
-    B --> C[SOC Home Labs]
-    C --> D[Entry-Level SOC Analyst]
-    D --> E[Threat Hunting / IR]
-    style D fill:#00b8a9,stroke:#fff,color:#000
-```
-
-- [x] Cybersecurity diploma and hands-on penetration testing internship
-- [x] Core tools: Splunk, Wireshark, Nmap, Burp Suite, Sysmon
-- [ ] Complete SOC home-lab portfolio
-- [ ] Earn an industry certification (Security+ / CySA+ / SC-200)
-- [ ] Land an entry-level SOC Analyst role 🎯
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/indhuja-s-642818431"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/indhujasnair-h"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-<br/><br/>
-
-> *"The quieter you become, the more you can hear, and in a SOC, that's where the alerts live."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
